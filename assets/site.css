@@ -39,13 +39,13 @@ p{margin:0}
 .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
 .brand{display:flex;align-items:center;gap:12px;color:var(--bone)}
 .brand .mono{font-family:var(--serif);font-weight:600;font-size:20px;letter-spacing:.04em;border:1px solid var(--gold);padding:6px 9px;line-height:1}
-.brand .name{font-size:12px;font-weight:600;letter-spacing:.34em;text-transform:uppercase}
-.menu{display:flex;align-items:center;gap:30px;list-style:none;margin:0;padding:0}
-.menu a{color:var(--bone-2);font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.brand .name{white-space:nowrap;font-size:12px;font-weight:600;letter-spacing:.34em;text-transform:uppercase}
+.menu{display:flex;align-items:center;gap:18px;list-style:none;margin:0;padding:0}
+.menu a{white-space:nowrap;color:var(--bone-2);font-size:13px;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
 .menu a:hover,.menu a[aria-current="page"]{color:var(--gold-hi)}
 .menu .btn{min-height:42px;padding:0 18px;color:var(--black)}
 .menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--bone);width:48px;height:48px;align-items:center;justify-content:center;cursor:pointer}
-@media (max-width:900px){
+@media (max-width:1240px){
   .menu-toggle{display:inline-flex}
   .menu{position:fixed;inset:72px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:var(--black);border-bottom:1px solid var(--line);padding:8px var(--gut) 24px;display:none}
   .menu.open{display:flex}
