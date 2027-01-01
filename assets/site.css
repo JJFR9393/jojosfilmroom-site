@@ -189,6 +189,14 @@ section{padding:clamp(72px,10vw,130px) 0;border-bottom:1px solid var(--line)}
 .foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .foot a{color:var(--bone-2);font-size:15px}
 .foot a:hover{color:var(--gold-hi)}
+/* Social links, every page */
+.social{margin-top:48px;padding-top:32px;border-top:1px solid var(--line)}
+.social ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:22px 14px}
+.social a{display:grid;justify-items:center;gap:9px;width:92px;color:var(--bone-2);font-size:13px}
+.social svg{box-sizing:content-box;width:22px;height:22px;padding:12px;fill:var(--gold-hi);border:1px solid var(--gold-deep);border-radius:50%;transition:fill .2s,background .2s}
+.social a:hover{color:var(--bone)}
+.social a:hover svg{fill:var(--black);background:var(--gold-hi)}
+@media (max-width:520px){.social ul{display:grid;grid-template-columns:repeat(3,1fr);gap:24px 8px}.social a{width:auto}}
 .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:48px;padding-top:24px;border-top:1px solid var(--line);font-size:13px;color:var(--nitrate)}
 
 /* Reveal on scroll */
